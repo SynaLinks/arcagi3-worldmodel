@@ -22,3 +22,28 @@ matching `<slug>*.pdf` (via `pymupdf4llm`). Code in `train.py` cites these by
 - **DreamerV1 / PlaNet** — latent-imagination lineage & the CEM-MPC planning shape.
 - **ICM** — prediction-error curiosity, the basis of the learned `surprise_head`.
 - **Plan2Explore / Disagreement** — the ensemble-disagreement upgrade for the novelty signal.
+
+## Cross-Reference Index
+
+For comprehensive architectural analysis including:
+- Component design decisions and trade-offs
+- Comparison with alternative methods
+- Extension roadmap with code examples
+- Experimental protocols and ablation studies
+
+See **[ARCHITECTURE_ANALYSIS.md](../ARCHITECTURE_ANALYSIS.md)** (855 lines, deep technical analysis).
+
+For practical AI assistant guidance including:
+- Code modification priorities
+- Training troubleshooting flowcharts
+- Common pitfalls and solutions
+- Quick reference cards
+
+See **[claude.md](../claude.md)** (325 lines, decision guide).
+
+For complete project introduction including:
+- Installation and usage instructions
+- Command-line parameters reference
+- Project structure overview
+
+See **[PROJECT_INTRODUCTION.md](../PROJECT_INTRODUCTION.md)** (595 lines, user guide).

@@ -1,20 +1,57 @@
-# Secrets
+```
+# Environment
 .env
+.env.local
+*.env.*
 
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
+# Dependencies
 .venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Tooling caches
-.pytest_cache/
-.ruff_cache/
+# Build artifacts
+dist/
+build/
+*.egg-info/
 
-# Run artifacts
-checkpoints/
-data/
-runs/
+# Logs
 *.log
-*.pt
-*.lance
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+*.pytest_cache
+
+# Distribution / packaging
+*.tar.gz
+*.whl
+*.zip
+
+# Local config
+.envrc
+.env.local
+```
